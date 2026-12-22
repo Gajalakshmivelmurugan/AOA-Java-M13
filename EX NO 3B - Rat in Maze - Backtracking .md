@@ -24,8 +24,8 @@ Explanation: One possible way is : left -> down -> left -> down -> right -> down
 ```
 /*
 Program to implement Reverse a String
-Developed by: MUKESH R
-Register Number: 212223240100
+Developed by: Gajalakshmi V
+Register Number: 212223040047
 */
 
 import java.util.*;
